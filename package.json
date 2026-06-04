@@ -1,0 +1,21 @@
+{
+  "name": "swisspme2-saas",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@9.15.4",
+  "scripts": {
+    "dev": "pnpm --parallel --filter './apps/*' dev",
+    "dev:web": "pnpm --filter @swisspme/web dev",
+    "dev:api": "pnpm --filter @swisspme/api dev",
+    "build": "pnpm -r build",
+    "lint": "pnpm -r lint",
+    "typecheck": "pnpm -r typecheck",
+    "format": "prettier --write .",
+    "prisma:generate": "pnpm --filter @swisspme/db prisma:generate",
+    "prisma:migrate": "pnpm --filter @swisspme/db prisma:migrate",
+    "prisma:studio": "pnpm --filter @swisspme/db prisma:studio"
+  },
+  "devDependencies": {
+    "prettier": "^3.3.3"
+  }
+}
